@@ -1,0 +1,291 @@
+/* src/styles/global.css - CONSOLIDACIÓN DE TODOS LOS ESTILOS */
+
+/* ==================================== */
+/* ESTILOS GLOBALES / BODY            */
+/* ==================================== */
+
+body {
+    display: block;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: whitesmoke;
+    color: black;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    list-style: none;
+}
+
+h1 {
+    font-weight: 800;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 20px;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    font-size: 2.5em;
+    letter-spacing: 2px;
+}
+
+main { 
+    display: block
+}
+
+/* ==================================== */
+/* ESTILOS DE HEADER/NAVBAR           */
+/* ==================================== */
+
+header {
+    background-color: var(--primary-color);
+    padding: 15px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100vw;
+}
+
+nav{
+    background-color:orange;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+}
+
+nav ul li a {
+    color: var(--text-light);
+    padding: 15px 30px;
+    display: block;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: color 0.3s, background-color 0.3s;
+    border-bottom: 3px solid transparent;
+    text-decoration: none; 
+}
+
+nav ul li a:hover {
+    color: var(--accent-color);
+    background-color: white;
+    border-bottom: 3px solid var(--accent-color);
+}
+
+
+/* ==================================== */
+/* ESTILOS DE HOME (#Inicio)          */
+/* ==================================== */
+#foto1 { 
+    align-items: center;
+    align-self: center;
+}
+
+#Inicio h1{
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* ==================================== */
+/* ESTILOS DE CARDS (#Camisetas)      */
+/* ==================================== */
+#container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 15px; /* Añadido para espaciar las tarjetas */
+}
+
+
+/* ==================================== */
+/* ESTILOS DE GALLERY (#Jugadores)    */
+/* ==================================== */
+#players-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    grid-auto-rows: minmax(100px, auto);
+    gap: 10px; 
+    align-items: center;
+    max-width: 1000px; 
+    margin: 0 auto; 
+    padding-bottom: 50px; 
+}
+
+#players-container img {
+    transition: transform 0.3s ease-in-out; 
+}
+
+#players-container img:hover {
+    transform: scale(1.1); 
+}
+
+
+/* ==================================== */
+/* ESTILOS DE CONTACT FORM (#Contacto)*/
+/* ==================================== */
+.Formulario{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    text-align: left;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2em;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+form > div {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; 
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #4A90E2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+    outline: none; 
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+    margin-top: 10px;
+}
+.checkbox-group input[type="checkbox"] {
+    margin-right: 10px;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+.checkbox-group label {
+    margin-bottom: 0;
+    font-weight: normal;
+    display: inline; 
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 15px;
+}
+
+.buttons button {
+    padding: 10px 25px;
+    border: 1px solid #333;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s, color 0.3s;
+    width: 48%;
+}
+
+.buttons button[type="submit"] {
+    background-color: #333;
+    color: white;
+}
+
+.buttons button[type="submit"]:hover {
+    background-color: #555;
+}
+
+.buttons button[type="button"] { /* Usamos type="button" en React para el reset */
+    background-color: #fff;
+    color: #333;
+}
+.buttons button[type="button"]:hover {
+    background-color: #f0f0f0;
+}
+
+
+/* ==================================== */
+/* ESTILOS DE FOOTER                  */
+/* ==================================== */
+footer{ 
+    display: flex;
+    gap: 15px;
+    background-color: orange;
+    width: 100%; 
+    text-align: left; 
+}
+
+footer ul li { list-style: none;}
+
+footer a { list-style: none;
+text-decoration: none;
+color: inherit;}
+
+footer a:hover { list-style: none;
+text-decoration: none;
+color: white;}
+
+footer p { margin:0;
+padding:0;
+padding-bottom: 5px;
+}
+
+
+.columnas {
+    flex: 1;
+    padding: 10px;
+    /* En el CSS original había un borde que eliminamos para el layout */
+    /* border: 1px solid #eee; */
+}
+
+.contacto-footer { 
+    text-align: center;
+}
+
+.contacto-footer img { 
+    margin-right: 5px;
+}
